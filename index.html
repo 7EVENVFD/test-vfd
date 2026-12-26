@@ -1,0 +1,153 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Visual Frame Designer</title>
+<meta name="claude:search" content="Site vitrine de Visual Frame Designer : covers, mix, beatmaking et créations GTA FiveM. Galerie de travaux en rose, avec un mode d’édition pour l’équipe.">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800;1,900&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#e75a8d;--bg:#0b050a;--card:#1c0e18;--ink:#ffeaf2;--soft:#3a1c30;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,system-ui,sans-serif}
+.w{max-width:1040px;margin:auto;padding:0 20px}
+h1,h2,h3{font-family:'Exo 2',system-ui,sans-serif;font-style:italic;font-weight:900;line-height:1.1;margin:0 0 12px}
+h1{font-size:clamp(2.2rem,6vw,4rem)}h2{font-size:2.2rem;color:var(--p)}h3{font-size:1.35rem}
+nav{display:flex;flex-wrap:wrap;gap:18px;padding:16px 0;justify-content:flex-end}nav a{color:var(--ink);font-weight:800;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding:24px 0 56px}
+.hero img{width:100%;filter:drop-shadow(0 0 28px var(--p))}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.hero img{order:-1;max-width:300px;margin:auto}}
+section{padding:40px 0;border-top:3px dashed var(--p)}
+.cat{margin:28px 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+article{background:var(--card);border:2px solid var(--soft);border-radius:18px;padding:14px;overflow-wrap:anywhere}
+article img,article video{width:100%;aspect-ratio:1;object-fit:contain;background:var(--soft);border-radius:10px;display:block}
+article h4{margin:10px 0 2px;font-size:1.05rem}article p{margin:0 0 8px}
+.btn,button{font:800 .95rem Nunito,system-ui,sans-serif;background:var(--p);color:#2a0a1c;border:2px solid var(--p);border-radius:99px;padding:8px 18px;cursor:pointer;text-decoration:none;display:inline-block}
+button.o{background:transparent;color:var(--ink);padding:4px 12px}.tools{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.empty{opacity:.7}footer{padding:32px 0 90px;text-align:center}
+#adm{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+[hidden]{display:none!important}
+dialog{background:var(--card);color:var(--ink);border:3px solid var(--p);border-radius:18px;width:min(460px,94vw);padding:20px}
+dialog label{display:block;font-weight:700;margin-bottom:10px}
+dialog input,dialog textarea{display:block;width:100%;font:inherit;padding:8px;border-radius:8px;border:2px solid var(--soft);background:var(--bg);color:var(--ink)}
+#msg{color:var(--p);font-weight:800}
+#in{position:fixed;inset:0;z-index:5;overflow:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:56px 20px 150px;text-align:center;transition:opacity .6s,visibility .6s;background:radial-gradient(circle at 50% 36%,#e75a8d38,transparent 30%),radial-gradient(circle at 85% 70%,#d9809f55,transparent 28%),radial-gradient(circle at 5% 8%,#e75a8d30,transparent 22%),#08040a}
+#in.off{opacity:0;visibility:hidden}
+#stars i{position:absolute;width:2px;height:2px;border-radius:9px;background:#fff;animation:tw 3s infinite alternate}@keyframes tw{to{opacity:.1}}
+.spin{perspective:900px}.spin img{display:block;width:min(380px,72vw);max-height:46vh;object-fit:contain;filter:drop-shadow(0 0 24px var(--p));animation:sp 7s linear infinite}@keyframes sp{to{transform:rotateY(360deg)}}
+#go{background:none;border:0;color:#fff;letter-spacing:.45em;position:relative}#go:hover{color:var(--p)}#go::before,#go::after{content:'—';margin:0 12px}
+#in p{margin:0;max-width:34ch;white-space:pre-line;opacity:.75;position:relative}
+#studio{position:absolute;top:20px;right:24px;font-weight:800;letter-spacing:.25em;opacity:.6}
+#socials,#legal{position:absolute;display:flex;gap:8px;flex-wrap:wrap}#socials{left:20px;bottom:56px}#legal{right:20px;bottom:16px;left:20px;justify-content:flex-end}
+#socials{flex-direction:column}#socials a{color:#ffeaf2;display:grid;place-items:center;width:40px;height:40px;border:1px solid #fff3;border-radius:50%}#socials a:hover{color:var(--p);border-color:var(--p)}#legal{align-items:center}#legal span{font-size:.8rem;opacity:.7}.kicker{color:var(--p);letter-spacing:.4em;text-transform:uppercase;margin-top:64px;font-size:.85rem}h2.pick{margin-top:6px}#adm{z-index:8;bottom:44px;right:20px;background:none;border:0;color:var(--ink);opacity:.3;font-size:.75rem;padding:4px 8px}#adm:hover,#adm:focus-visible{opacity:1}#in:not(.off)~#adm{display:none}#panel{position:fixed;inset:0;z-index:9;overflow:auto;background:#08040a;display:flex;padding:24px}#panel>div{margin:auto;width:min(420px,100%);text-align:center}#panel input{width:100%;font:inherit;padding:12px;margin-bottom:12px;border-radius:10px;border:1px solid var(--soft);background:var(--card);color:var(--ink)}#panel button{display:block;width:100%;margin-top:10px}#legal button{font-size:.75rem;letter-spacing:.15em;opacity:.6;border:0;padding:0 8px}#legal button:hover{opacity:1;color:var(--p)}
+@media(prefers-reduced-motion:reduce){.spin img,#stars i{animation:none}}
+body{background:radial-gradient(circle at 85% 70%,#d9809f45,transparent 28%),radial-gradient(circle at 5% 8%,#e75a8d30,transparent 22%),#08040a fixed;min-height:100vh}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:6}
+#app{position:relative;text-align:center;padding-top:70px;padding-bottom:180px}
+em{font-style:normal;color:var(--p)}h1{font-size:clamp(1.6rem,4vw,2.2rem);white-space:pre-line;font-style:normal}h2{color:var(--ink);font-style:normal;margin-top:64px}
+.about{max-width:680px;margin:auto}.sub{opacity:.7}
+.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+button.cat{margin:0;width:min(320px,100%);text-align:left;background:#0d0910cc;color:var(--ink);border:1px solid #ffffff1f;border-radius:16px;padding:24px;transition:border-color .2s,transform .2s}
+button.cat:hover{border-color:var(--p);transform:translateY(-3px)}.cat span{display:block;font-size:1.6rem;margin-bottom:12px}.cat strong{display:block;font:800 1.25rem 'Exo 2',sans-serif}.cat small{font-weight:400;opacity:.65}
+.grid{text-align:left}.tools{justify-content:center;margin-top:20px}
+#back{position:absolute;top:20px;left:20px;width:40px;height:40px;padding:0}
+#studio,#socials,#legal{position:fixed;z-index:7}
+@media(min-width:701px) and (max-width:1100px){#app{padding-left:80px;padding-right:80px}}@media(max-width:700px){#socials,#legal{position:static;justify-content:center;padding:8px 16px}#socials{flex-direction:row}#in:not(.off)~#socials,#in:not(.off)~#legal{position:fixed}#app{padding-bottom:40px}}
+.spin:has(#c3d:not([hidden])) img{display:none}#c3d{width:min(460px,88vw,54vh);height:min(460px,88vw,54vh);filter:drop-shadow(0 0 24px var(--p))}
+dialog select{display:block;width:100%;font:inherit;padding:8px;border-radius:8px;background:var(--bg);color:var(--ink)}
+#panel.full{padding:0;align-items:stretch;text-align:left}
+#panel.full aside{width:220px;flex:none;padding:16px;background:#120b10;overflow:auto}aside img{width:120px;display:block;margin:0 auto 16px}
+#panel.full aside button{text-align:left;background:none;color:var(--ink);border-color:transparent;border-radius:12px;margin-top:4px}#panel.full aside button.on{background:var(--p);color:#2a0a1c}
+#panel main{flex:1;min-width:0;padding:24px;overflow:auto}#panel main h2{margin-top:0}
+#panel.full main button{display:inline-block;width:auto;margin:0}#panel.full #q{max-width:320px}
+.bx{background:#141015;border:1px solid var(--soft);border-radius:16px;padding:16px;margin-top:16px;min-width:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}#panel.full button.stat{display:block;width:100%;text-align:left;color:var(--ink);border-radius:16px;border-color:var(--p)}.stat strong{display:block;font-size:2rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid #ffffff14}.row>div{flex:1;min-width:140px}.row small{display:block;opacity:.6}.row meter{flex:1}
+.tag{color:var(--p);font-weight:800;font-size:.85rem}#panel.full .quick{display:grid;grid-template-columns:1fr 1fr;gap:10px}#panel.full .quick button{width:100%;border-radius:12px}
+@media(max-width:700px){#panel.full{display:block}#panel.full aside{width:auto}#panel.full aside button{display:inline-block;width:auto}aside img{display:none}}
+</style></head><body>
+<div id="stars"></div>
+<div id="in"><div class="spin"><img id="ilogo" src="logo-plein.webp" alt="Visual Frame Designer"><canvas id="c3d" role="img" aria-label="Logo Visual Frame Designer en 3D" hidden></canvas></div><button id="go">ENTRER</button><p id="itext"></p></div>
+<span id="studio"></span><div id="socials"></div><div id="legal"></div>
+<div class="w" id="app" inert></div>
+<button id="adm">Équipe</button>
+<div id="panel" hidden></div>
+<dialog id="dlg"></dialog>
+<script>
+let conf={name:'Visual Frame Designer',title:'On habille ton son et ton perso',text:'Covers, mix et beatmaking pour les artistes. Chaînes, accessoires, clips, trailers et doublages pour GTA FiveM. Pour les joueurs, les créateurs et tous les autres.',btn:'Commander sur Discord',link:'',color:'#e75a8d',logo:'',foot:'Visual Frame Designer, créations FiveM et bien plus.',intro:'Vente de service FiveM / audiovisuel\n(Clips, trailers, chaîne 3D, mix…)',studio:'',mail:'',youtube:'',instagram:'',x:'',mentions:'',cgv:'',privacy:'',
+ about:'Visual Frame Designer n’est pas un simple serveur où l’on enchaîne des commandes. C’est un espace dédié à la création, où chaque projet devient une *signature*. Une *direction artistique*. Une vision qui se ressent dès le premier regard.\n\nChaque cover, chaque clip, chaque trailer est pensé avec *intention*. Rien n’est automatique, rien n’est générique, je travaille les détails, les contrastes et le rythme visuel pour donner du sens à chaque création. L’objectif n’est pas seulement de produire, mais de *marquer*.\n\nJe choisis une approche *artisanale*, basée sur l’écoute et l’échange. Comprendre votre univers, vos attentes, votre identité permet de créer quelque chose de juste. Une collaboration sincère donne toujours un résultat plus fort, ici, la qualité visuelle commence par la *qualité humaine*.\n\nVisual Frame Designer, c’est aussi une dynamique. Une *communauté* investie, des partages, des conseils, des événements… un environnement où la créativité évolue et se nourrit.\n\nRejoindre Visual Frame Designer, ce n’est pas simplement commander un visuel. C’est faire le choix d’une image qui reflète réellement votre *ambition*.',
+ head:'Je ne propose pas simplement\ndes services visuels.\nJe construis des *identités*.',pick:'Choisissez une catégorie',
+ cats:[['clips','🎬','Clips','Vidéos et trailers cinématiques'],['chaines','🧊','3D','Chaînes et animations 3D'],['mix','🎚️','Mix','Mixage, mastering et beatmaking'],['doub','🎙️','Doublage','Voix off et enregistrements'],['graph','🎨','Graphisme','Identité visuelle et design'],['covers','💿','Cover','Pochettes et artworks'],['web','💻','Création de site web','Sites vitrines et e-commerce']].map(([id,icon,name,sub])=>({id,icon,name,sub}))};
+let works=[],db=null,assets=null,edit=false,ready=false,cur=null;
+const alias={trailers:'clips',beat:'mix'};
+const $=id=>document.getElementById(id);
+function el(t,p={},...k){const e=document.createElement(t);Object.assign(e,p);e.append(...k.filter(Boolean));return e}
+const safe=u=>/^https:\/\//i.test(u||'')?u:'';
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const b=(t,f,c='o')=>el('button',{textContent:t,className:c,onclick:f});
+const ext=(t,u)=>el('a',{className:'btn',textContent:t,href:u,target:'_blank',rel:'noopener'});
+function del(f){const x=b('Supprimer',()=>{if(x.dataset.s)f().catch(fail);else{x.dataset.s=1;x.textContent='Confirmer la suppression'}});return x}
+function fail(e){alertBox('Enregistrement impossible : '+(e&&e.message||'réessaie.'))}
+function alertBox(t){const d=$('dlg');d.replaceChildren(el('p',{textContent:t}),b('Fermer',()=>d.close()));if(!d.open)d.showModal()}
+const save=()=>db.doc('site/config').set(conf);
+function change(f){const c=structuredClone(conf);f(c);conf=c;render();return save()}
+function form(title,fields,done){const d=$('dlg'),ins={},msg=el('p',{id:'msg'});
+const rows=fields.map(([k,l,v,t])=>{const i=el(Array.isArray(t)?'select':t=='area'?'textarea':'input');if(Array.isArray(t)){i.append(...t.map(x=>el('option',{textContent:x})));if(v)i.value=v}else if(t=='file'){i.type='file';i.accept=k=='logo'?'image/*':'image/*,video/mp4,video/webm'}else{if(t=='color')i.type='color';i.value=v||''}ins[k]=i;return el('label',{},l,i)});
+const ok=b('Enregistrer',async()=>{ok.disabled=true;msg.textContent='Enregistrement…';try{const o={};for(const[k,i]of Object.entries(ins)){if(i.type=='file'){const f=i.files[0];if(f){const r=await assets.upload(f);o[k]=r.id;o[k+'Type']=r.contentType}}else o[k]=i.value.trim()}await done(o);d.close()}catch(e){msg.textContent='Échec : '+(e.message||'réessaie.');ok.disabled=false}},'btn');
+d.replaceChildren(el('h3',{textContent:title}),...rows,msg,el('div',{className:'tools'},ok,b('Annuler',()=>d.close())));d.showModal()}
+function workForm(cat,w={}){form(w.id?'Modifier la réalisation':'Ajouter une réalisation',[['title','Titre',w.title],['desc','Description',w.desc,'area'],['link','Lien (YouTube, SoundCloud…), commence par https://',w.link],['file','Image PNG/JPG ou vidéo','', 'file']],async o=>{if(!o.title)throw Error('ajoute un titre.');const{id,...old}=w;await db.doc('works/'+(id||uid())).set({...old,...o,cat,at:w.at||Date.now()})})}
+function card(w){let m=null;if(w.file){const src='/_blob/'+encodeURIComponent(w.file);m=(w.fileType||'').startsWith('video')?el('video',{src,controls:true,preload:'metadata'}):el('img',{src,alt:w.title,loading:'lazy'})}
+return el('article',{},m,el('h4',{textContent:w.title}),el('p',{textContent:w.desc||''}),safe(w.link)&&ext('Voir ou écouter',w.link),edit&&el('div',{className:'tools'},b('Modifier',()=>workForm(w.cat,w)),del(()=>db.doc('works/'+w.id).delete())))}
+function settings(){form('Réglages du site',[['name','Nom',conf.name],['head','Grand titre (*mot* = en rose)',conf.head,'area'],['about','Présentation (*mot* = en rose)',conf.about,'area'],['pick','Titre des catégories',conf.pick],['link','Lien Discord ou contact (https://)',conf.link],['color','Couleur principale',conf.color,'color'],['intro','Texte de la page d’entrée',conf.intro,'area'],['studio','Signature en haut à droite',conf.studio],['mail','Adresse e-mail',conf.mail],...[['youtube','YouTube'],['instagram','Instagram'],['x','X']].map(([k,n])=>[k,'Lien '+n+' (https://)',conf[k]]),['mentions','Mentions légales',conf.mentions,'area'],['cgv','CGV',conf.cgv,'area'],['privacy','Confidentialité',conf.privacy,'area'],['logo','Nouveau logo','','file']],o=>change(c=>{delete o.logoType;Object.assign(c,o)}))}
+const rename=(t,v,f)=>form(t,[['name','Nom',v]],o=>{if(!o.name)throw Error('écris un nom.');return change(c=>f(c,o.name))});
+const logoSrc=()=>conf.logo?'/_blob/'+encodeURIComponent(conf.logo):'logo-plein.webp';
+function intro(){$('c3d').hidden=!(window.has3d&&!conf.logo);$('ilogo').src=logoSrc();$('itext').textContent=conf.intro;$('studio').textContent=conf.studio;
+const mail=/^[^\s@?&]+@[^\s@?&]+$/.test(conf.mail)?'mailto:'+conf.mail:'';
+const ic={'E-mail':'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',YouTube:'<rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/>',Instagram:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/>',X:'<path d="M4 4l16 16M20 4L4 20"/>',Discord:'<path d="M8 6c3-1 5-1 8 0l3 2 2 9-5 2-1-2c-2 .5-4 .5-6 0l-1 2-5-2 2-9z"/><path d="M9 12h.01M15 12h.01"/>'};
+$('socials').replaceChildren(...[['E-mail',mail],['YouTube',safe(conf.youtube)],['Instagram',safe(conf.instagram)],['X',safe(conf.x)],['Discord',safe(conf.link)]].map(([t,u])=>{const a=el('a',{href:u||'#',title:t,ariaLabel:t});a.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+ic[t]+'</svg>';if(u){a.target='_blank';a.rel='noopener'}else a.onclick=e=>{e.preventDefault();alertBox(t+' : lien bientôt disponible.')};return a}));
+$('legal').replaceChildren(...[['Mentions légales',conf.mentions],['CGV',conf.cgv],['Confidentialité',conf.privacy]].map(([t,v])=>b(t,()=>{alertBox(v||t+' : contenu à venir.');$('dlg').firstChild.style.whiteSpace='pre-line'})),el('span',{textContent:'© 2026'}))}
+function rich(t,v){const e=el(t);v.split('*').forEach((p,i)=>e.append(i%2?el('em',{textContent:p}):p));return e}
+function catForm(k={}){form(k.id?'Modifier la catégorie':'Nouvelle catégorie',[['icon','Icône (un emoji)',k.icon],['name','Nom',k.name],['sub','Sous-titre',k.sub]],o=>{if(!o.name)throw Error('écris un nom.');return change(c=>{const x=c.cats.find(a=>a.id==k.id);x?Object.assign(x,o):c.cats.push({id:uid(),...o})})})}
+function open_(id){cur=id;render();scrollTo(0,0)}
+function back(){if(cur)return open_(null);$('in').classList.remove('off');$('app').inert=true}
+function render(){document.documentElement.style.setProperty('--p',conf.color);document.title=conf.name;intro();
+const k=conf.cats.find(c=>c.id==cur);let body;
+if(k){const list=works.filter(w=>(alias[w.cat]||w.cat)==k.id).sort((x,y)=>y.at-x.at);
+body=[el('h2',{textContent:k.name}),el('p',{className:'sub',textContent:k.sub||''}),edit&&el('div',{className:'tools'},b('+ Ajouter une réalisation',()=>workForm(k.id),'btn'),b('Modifier la catégorie',()=>catForm(k)),del(()=>{cur=null;return change(c=>c.cats=c.cats.filter(a=>a.id!=k.id))})),list.length?el('div',{className:'grid'},...list.map(card)):el('p',{className:'sub',textContent:'Les premières créations arrivent bientôt.'})]}
+else body=[rich('h1',conf.head),el('div',{className:'about'},...conf.about.split(/\n\s*\n/).map(p=>rich('p',p))),el('div',{className:'kicker',textContent:'Nos services'}),el('h2',{className:'pick',textContent:conf.pick}),el('div',{className:'cats'},...conf.cats.map(c=>el('button',{className:'cat',onclick:()=>open_(c.id)},el('span',{textContent:c.icon||'✦'}),el('strong',{textContent:c.name}),el('small',{textContent:c.sub||''})))),edit&&el('div',{className:'tools'},b('Ajouter une catégorie',()=>catForm(),'btn'),b('Réglages du site',settings,'btn'))];
+const arrow=b('←',back);arrow.id='back';arrow.ariaLabel='Retour';
+$('app').replaceChildren(arrow,...body.filter(Boolean))}
+render();
+for(let i=0;i<60;i++){const d=el('i');d.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:-${Math.random()*3}s`;$('stars').append(d)}
+$('go').onclick=()=>{$('in').classList.add('off');$('app').inert=false};
+let unlocked=false;
+function closePanel(){$('panel').hidden=true}
+function panel(){const p=$('panel'),box=el('div');p.className='';p.replaceChildren(box);p.hidden=false;
+if(!unlocked){const i=el('input',{type:'password',placeholder:'Mot de passe',ariaLabel:'Mot de passe',autocomplete:'current-password'}),msg=el('p',{role:'alert'});
+const go=async()=>{const d=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(i.value));if([...new Uint8Array(d)].map(x=>x.toString(16).padStart(2,'0')).join('')=='306b50fa376adb3efa1afa276adf35d878db7fbe5f1b95ec913c52dab49a9ea8'){unlocked=true;panel()}else msg.textContent='Mot de passe incorrect.'};
+i.onkeydown=e=>{if(e.key=='Enter')go()};box.append(el('h2',{textContent:'Espace équipe'}),i,msg,b('Se connecter',go,'btn'),b('Retour au site',closePanel));i.focus();return}
+dash()}
+$('adm').onclick=panel;
+(async()=>{if(!window.claude)return;db=await claude.use('db');if(!db)return;assets=await claude.use('assets');
+const show=()=>{if(assets&&ready)$('adm').hidden=false};
+db.doc('site/config').onSnapshot(s=>{if(s.exists)conf={...conf,...structuredClone(s.data())};if(s.exists||!s.metadata?.fromCache){ready=true;show()}render()},()=>{});
+db.collection('works').onSnapshot(q=>{works=q.docs.map(d=>({...d.data(),id:d.id}));render()},()=>{});
+})();
+</script><script src="admin.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="logo3d.js"></script>
+<script>
+try{
+const T=THREE,cv=document.getElementById('c3d'),R=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.setSize(600,600,false);
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(32,1,.1,100),logo=new T.Group();cam.position.z=18;sc.add(logo,new T.AmbientLight(0xffffff,.75));
+const l1=new T.DirectionalLight(0xffffff,.45);l1.position.set(-4,5,7);const l2=new T.DirectionalLight(0xff6fae,.4);l2.position.set(4,-3,-5);sc.add(l1,l2);
+const inside=(p,q)=>{let c=false;for(let i=0,j=q.length-1;i<q.length;j=i++)if((q[i].y>p.y)!=(q[j].y>p.y)&&p.x<(q[j].x-q[i].x)*(p.y-q[i].y)/(q[j].y-q[i].y)+q[i].x)c=!c;return c};
+for(const o of window.VFD3D){
+const loops=o.l.map(a=>{const p=[];for(let i=0;i<a.length;i+=2)p.push(new T.Vector2(a[i]-.16,a[i+1]-.2));return{p,a:Math.abs(T.ShapeUtils.area(p))}});
+for(const l of loops){l.in=loops.filter(m=>m!==l&&m.a>l.a&&inside(l.p[0],m.p))}
+const shapes=loops.filter(l=>l.in.length%2==0).map(l=>{const h=new T.Shape(l.p);h.holes=loops.filter(m=>m.in.length==l.in.length+1&&m.in.includes(l)).map(m=>new T.Path(m.p));return h});
+const g=new T.ExtrudeGeometry(shapes,{depth:o.e*2,bevelEnabled:o.b>0,bevelThickness:o.b,bevelSize:o.b,bevelOffset:-o.b,bevelSegments:2});
+const m=new T.Mesh(g,new T.MeshStandardMaterial({color:o.c,roughness:.35,emissive:o.c,emissiveIntensity:.18}));m.position.z=o.z-o.e;logo.add(m)}
+window.has3d=true;intro();
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+(function loop(t){requestAnimationFrame(loop);if(document.getElementById('in').classList.contains('off'))return;logo.rotation.y=still?0:(t||0)/1100;R.render(sc,cam)})();
+}catch(e){console.warn(e)}
+</script></body></html>
